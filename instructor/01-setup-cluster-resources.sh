@@ -2,7 +2,7 @@
 # Instructor pre-setup, after the cluster is ACTIVE: namespaces, ECR repository, Container Insights.
 # Usage: bash instructor/01-setup-cluster-resources.sh
 set -euo pipefail
-CLUSTER=${CLUSTER:-kyc-eks}; REGION=${REGION:-us-east-1}; REPO=${REPO:-kyc-verification-service}
+CLUSTER=${CLUSTER:-ask-private-eks-kyc}; REGION=${REGION:-us-east-1}; REPO=${REPO:-kyc-verification-service}
 aws eks update-kubeconfig --name "$CLUSTER" --region "$REGION"
 kubectl create namespace staging --dry-run=client -o yaml | kubectl apply -f -
 kubectl create namespace production --dry-run=client -o yaml | kubectl apply -f -

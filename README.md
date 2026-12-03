@@ -34,7 +34,7 @@ curl -s localhost:8000/verify -H 'content-type: application/json' -d @samples/pa
 
 | Resource | Name |
 |---|---|
-| EKS cluster (us-east-1) | `kyc-eks` (namespaces `staging`, `production`) |
+| EKS cluster (us-east-1) | `ask-private-eks-kyc` (namespaces `staging`, `production`) |
 | ECR repository | `kyc-verification-service` |
 | Faulty release | image tag `v2` in the ECR repository (do not deploy until Task 5) |
 

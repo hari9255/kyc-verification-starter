@@ -1,10 +1,12 @@
 # Instructor pre-setup: the EKS cluster for the KYC capstone (about 20 minutes).
 # Run from AWS CloudShell (us-east-1):  eksctl create cluster -f instructor/cluster.yaml
-# Lab limits respected: t3.small nodes, gp3 20 GB volumes, STANDARD support, us-east-1.
+# Lab limits respected: the name must start with ask-private-eks (the lab allows CloudFormation
+# stacks and role pass-through only for eksctl-ask-private-eks-*), t3.small nodes, gp3 20 GB,
+# STANDARD support, us-east-1.
 apiVersion: eksctl.io/v1alpha5
 kind: ClusterConfig
 metadata:
-  name: kyc-eks
+  name: ask-private-eks-kyc
   region: us-east-1
 upgradePolicy:
   supportType: STANDARD               # lab policy may deny EXTENDED support (the default)
